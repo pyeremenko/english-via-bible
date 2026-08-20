@@ -4,7 +4,7 @@
 
 ---
 
-## Урок 1: Luke 1:16 (От Луки 1:16)
+## ✅ Урок 1: Luke 1:16 (От Луки 1:16)
 
 Luke chapter one, verse sixteen.
 And he will turn many of the children of Israel to the Lord their God.
@@ -46,7 +46,7 @@ And he will turn many of the children of Israel to the Lord their God.
 
 ---
 
-## Урок 2: John 1:49 (От Иоанна 1:49)
+## ✅ Урок 2: John 1:49 (От Иоанна 1:49)
 
 John chapter one, verse forty nine.
 Nathanael answered and said to Him, “Rabbi, You are the Son of God! You are the King of Israel!”
