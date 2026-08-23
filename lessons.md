@@ -14,8 +14,8 @@ And he will turn many of the children of Israel to the Lord their God.
 
 Давайте посмотрим на перевод отдельных частей
 
-- he will turn - он обратит
-- many of the children of Israel - И многих из детей Израиля
+- he will turn - Он обратит
+- many of the children of Israel - многих из детей Израиля
 - to the Lord their God - к Господу, их Богу
 
 Теперь, выучим новые слова:
